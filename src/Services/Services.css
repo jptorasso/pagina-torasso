@@ -1,0 +1,114 @@
+.services {
+  padding: 3rem 1rem;
+  background: #ffffff;
+  font-family: "Poppins", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  color: #2b2b2b;
+  margin: 0 0 .6rem;
+  font-weight: 800;
+}
+
+.section-title i { color: #7b57ff; margin-right: .6rem; }
+
+.section-subtitle {
+  text-align: center;
+  color: #4a4a4a;
+  margin: 0 auto 1.2rem;
+  max-width: 720px;
+}
+
+.svc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.1rem;
+  margin-top: 1.8rem;
+  align-items: stretch;
+}
+
+.svc-card {
+  background: #fff;
+  border-radius: 16px;
+  border: 1px solid #f0efff;
+  padding: 1.1rem;
+  box-shadow: 0 10px 24px rgba(15, 15, 40, 0.06);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.svc-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 36px rgba(15, 15, 40, 0.10);
+}
+
+.svc-card__head {
+  display: flex;
+  align-items: center;
+  gap: .9rem;
+  margin-bottom: .4rem;
+}
+
+.svc-card__icon {
+  font-size: 1.7rem;
+  color: #7b57ff;
+}
+
+.svc-card__titles h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #222;
+  font-weight: 800;
+}
+
+.svc-chip {
+  margin-top: .2rem;
+  display: inline-block;
+  font-size: .75rem;
+  background: linear-gradient(135deg, #7b57ff, #b85e1f);
+  color: #fff;
+  border-radius: 999px;
+  padding: .15rem .5rem;
+}
+
+.svc-card__desc {
+  color: #333;
+  margin: .6rem 0 .8rem;
+  font-weight: 600;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.svc-card__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: .35rem;
+}
+
+.svc-card__list li {
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+
+.svc-card__list i {
+  color: #7b57ff;
+}
+
+.fade-in-up {
+  animation: fadeInUp .6s ease both;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 520px) {
+  .section-title { font-size: 1.6rem; }
+  .svc-card__icon { font-size: 1.5rem; }
+}

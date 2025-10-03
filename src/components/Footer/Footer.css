@@ -1,0 +1,31 @@
+.footer {
+  background: linear-gradient(135deg, #7b57ff, #b85e1f);
+  color: #fff;
+  padding: 1.5rem 1rem;
+  text-align: center;
+  margin-top: 2rem;
+  font-family: "Poppins", sans-serif;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 0.8rem;
+}
+
+.footer-content a {
+  color: #fff;
+  font-size: 1.8rem;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.footer-content a:hover {
+  transform: scale(1.2);
+  color: #222;
+}
+
+.footer-copy {
+  font-size: 0.85rem;
+  opacity: 0.9;
+}
